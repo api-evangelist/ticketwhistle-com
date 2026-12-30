@@ -1,4 +1,4 @@
-# TicketWhistle: LaLiga ticket sale dates
+# TicketWhistle
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TicketWhistle: LaLiga ticket sale dates is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ticketwhistle.com/
+TicketWhistle (ticketwhistle.com) is a free football ticket-alert service that emails fans 24 hours before their club's or national team's tickets go on sale, with a paid yearly subscription adding instant, 1-hour and 5-minute alerts. It reads sale windows from clubs' official websites across LaLiga, the Premier League, Serie A, Ligue 1, the Bundesliga, MLS, Liga MX, the Brasileirão and more, citing each official source, and publishes them as open JSON data with an OpenAPI description, an llms.txt index and a remote MCP server for AI assistants. It does not sell tickets.
+
+**Areas:** Company · Football · Sports · Tickets · Alerts · Open Data · MCP · LaLiga
+
+## TicketWhistle on APIs.io
+
+Everything profiled for TicketWhistle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ticketwhistle-com/](https://apis.io/providers/ticketwhistle-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [TicketWhistle Clubs API](https://apis.io/apis/ticketwhistle-com/ticketwhistle-com-clubs-api/) — The Clubs API from TicketWhistle, for clubs.
+- [TicketWhistle Clubs.json API](https://apis.io/apis/ticketwhistle-com/ticketwhistle-com-clubs-json-api/) — The Clubs.json API from TicketWhistle, for clubs.json.
+- [TicketWhistle Stats.json API](https://apis.io/apis/ticketwhistle-com/ticketwhistle-com-stats-json-api/) — The Stats.json API from TicketWhistle, for stats.json.
+- [TicketWhistle Windows.json API](https://apis.io/apis/ticketwhistle-com/ticketwhistle-com-windows-json-api/) — The Windows.json API from TicketWhistle, for windows.json.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TicketWhistle Agentic Access](https://apis.io/agentic-access/ticketwhistle-com/ticketwhistle-com-agentic-access/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [TicketWhistle Club Barcelona Example](https://apis.io/examples/ticketwhistle-com/ticketwhistle-com-club-barcelona-example/)
+- [TicketWhistle Stats Example](https://apis.io/examples/ticketwhistle-com/ticketwhistle-com-stats-example/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TicketWhistle Openapi Overlay](https://apis.io/overlays/ticketwhistle-com/ticketwhistle-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TicketWhistle API Rules](https://apis.io/rules/ticketwhistle-com/ticketwhistle-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TicketWhistle Authentication](https://apis.io/security/ticketwhistle-com/ticketwhistle-com-authentication/)
+- [TicketWhistle Domain Security](https://apis.io/security/ticketwhistle-com/ticketwhistle-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TicketWhistle Plans Pricing](https://apis.io/plans/ticketwhistle-com/ticketwhistle-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TicketWhistle Rate Limits](https://apis.io/rate-limits/ticketwhistle-com/ticketwhistle-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ticketwhistle.com/)
+- [Documentation](https://ticketwhistle.com/llms.txt)
+- [API reference](https://ticketwhistle.com/openapi.json)
+- [Pricing](https://ticketwhistle.com/upgrade?l=en)
+- [Terms of service](https://ticketwhistle.com/en/legal/terms)
+- [Privacy policy](https://ticketwhistle.com/en/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 44.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 40.9 |
+
+**Agent readiness 32.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 18.7** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ticketwhistle-com/](https://apis.io/providers/ticketwhistle-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TicketWhistle: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ticketwhistle-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
